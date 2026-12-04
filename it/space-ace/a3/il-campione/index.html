@@ -168,6 +168,11 @@ h2.macchina .quante{font-family:var(--mono);font-size:11px;
 .frammento td .dura{font-family:var(--mono);font-size:11px;color:var(--brace)}
 .frammento .catena{border-top:0;border-bottom:1px solid var(--bordo)}
 .dim{color:var(--tenue)}
+/* 22 nov 2026: il suono della mossa, in testa all'esito (v. _suono_html): l'onda liscia e' il beep, quella a denti il buzz; maschera col colore del testo */
+.beep,.buzz{display:inline-block;width:.92em;height:.92em;margin-right:.16em;vertical-align:-.13em;background:currentColor;
+  -webkit-mask:var(--onda) no-repeat center/contain;mask:var(--onda) no-repeat center/contain}
+.beep{--onda:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' d='M1.2 8C2.6 3.2 4.6 3.2 5.7 8S8.8 12.8 10.2 8S13.4 3.2 14.8 8'/%3E%3C/svg%3E")}
+.buzz{--onda:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' d='M1.2 8L2.6 4.4L4.4 11.6L6.2 4.4L8 11.6L9.8 4.4L11.6 11.6L13.4 4.4L14.8 8'/%3E%3C/svg%3E")}
 /* 13 ott, Alan: <<il numero di frammento potrebbe essere un po' piu' evidente>> */
 /* 14 ott: le figure del libro, che sono carta, dentro il sito che e' scuro. */
 figure.carta{margin:18px 0 22px;padding:0;background:#FDF9F2;border-radius:8px;overflow:hidden}
@@ -525,7 +530,7 @@ header{border-bottom-color:rgba(239,210,46,.34)}
 </header>
 <p class="punta">&#9888; In questa pagina si parla della <b>difficolt&agrave; Space Ace</b>, la pi&ugrave; dura del gioco. &Egrave; quella che ti fa giocare tutte e tredici le scene del disco; le altre due &mdash; Cadet e Captain &mdash; mancano di alcune scene.</p>
 <h2>In Space Ace la domanda non &egrave; solo <i>dove muovere</i></h2>
-<p>Space Ace ti mette davanti la stessa crudelt&agrave; di Dragon&rsquo;s Lair &mdash; mezzo secondo di ritardo e sei morto &mdash; e poi ne aggiunge una tutta sua. <b>Il pulsante dello sparo</b>, in certe occasioni ti <b>trasforma</b>: prendere l&rsquo;<b>energia</b> ti fa passare da Dexter a Ace, e da quel momento cambia quanto vale quello che fai.</p>
+<p>Space Ace ti mette davanti la stessa crudelt&agrave; di Dragon&rsquo;s Lair &mdash; mezzo secondo di ritardo e sei morto &mdash; e poi ne aggiunge una tutta sua. <b>Il pulsante dello sparo</b>, in certe occasioni, ti <b>trasforma</b>: prendere l&rsquo;<b>energia</b> ti fa passare da Dexter a Ace, e da quel momento cambia quanto vale quello che fai.</p>
 <p>Cos&igrave; le mosse che ti salvano non sono tutte uguali. In certi punti il gioco te ne offre <b>due</b>, ma hanno <b>valori diversi</b>. In certi frangenti la mossa che ti sembra <b>pi&ugrave; naturale</b> &egrave; proprio quella che ti fa fare <b>meno punti</b>. Nel film non c&rsquo;&egrave; niente che te lo dica: il suggerimento ti indica <b>dove muoverti</b>, ma mai <b>quanto vale una scelta</b>.</p>
 <p class="punta"><b>Questa pagina &egrave; l&rsquo;elenco di quei punti</b>, contati sui byte del programma. Alla difficolt&agrave; Space Ace, contando tutte le stesure di ogni scena, ce ne sono <b>29</b>: ventisette nelle carte del mazzo, e due nel Rapimento di Kimberly, che apre ogni partita e non &egrave; una carta. Una partita ne incontra al pi&ugrave; <b>venti</b>, e la partita perfetta tutti e venti: delle sette scene con lo specchio che a Space Ace non si concatenano te ne tocca una stesura sola, e i due bivi del rientro di Borf non li incontri mai: il rientro &egrave; l&rsquo;altra stesura dell&rsquo;ingresso, e in una partita non si gioca (dopo una morte la macchina ti rimette nella stesura dove sei morto).</p>
 <h2>La legge del rinvio</h2>
@@ -667,7 +672,7 @@ header{border-bottom-color:rgba(239,210,46,.34)}
 <li><a href="/it/come-si-difendono/"><span class="dove">Quattro meccanismi, in tre macchine, con lo stesso bersaglio</span>Come le macchine si difendono</a></li>
 </ul></nav>
 <footer>
-<div class="timbro"><span><span class="et">revisione</span><b>33</b></span><span>Pubblicata il <b>5 settembre 2026</b>, aggiornata il <b>12 novembre 2026</b></span><span class="stato viva"><span class="et">stato</span><b>in revisione</b></span><span><span class="et">controlli sui byte</span><b>777 su 777</b></span><span class="colore"><span class="et">il colore</span><b>dal logo della macchina</b></span></div>
+<div class="timbro"><span><span class="et">revisione</span><b>34</b></span><span>Pubblicata il <b>5 settembre 2026</b>, aggiornata il <b>16 novembre 2026</b></span><span class="stato viva"><span class="et">stato</span><b>in revisione</b></span><span><span class="et">controlli sui byte</span><b>791 su 791</b></span><span class="colore"><span class="et">il colore</span><b>dal logo della macchina</b></span></div>
 <p class="stampa">phenoma.org/it/space-ace/a3/il-campione/</p>
 <p class="conto">83 pagine &middot; Dragon&rsquo;s Lair 51 &middot; Space Ace 5 &middot; Dragon&rsquo;s Lair II: Time Warp 2 &middot; Esh&rsquo;s Aurunmilla 3 &middot; Cliff Hanger 3 &middot; Super Don Quix-ote 5 &middot; Road Blaster 3 &middot; trasversali 2 &middot; <b>0 approvate</b> su 74 &mdash; approvata vuol dire letta e firmata da Alan, non ancora nessuna: le altre sono pubblicate per essere corrette.</p>
   <a href="/">Phenoma</a> &middot; Laserdisc Rom Atlas &middot;

@@ -168,6 +168,11 @@ h2.macchina .quante{font-family:var(--mono);font-size:11px;
 .frammento td .dura{font-family:var(--mono);font-size:11px;color:var(--brace)}
 .frammento .catena{border-top:0;border-bottom:1px solid var(--bordo)}
 .dim{color:var(--tenue)}
+/* 22 nov 2026: il suono della mossa, in testa all'esito (v. _suono_html): l'onda liscia e' il beep, quella a denti il buzz; maschera col colore del testo */
+.beep,.buzz{display:inline-block;width:.92em;height:.92em;margin-right:.16em;vertical-align:-.13em;background:currentColor;
+  -webkit-mask:var(--onda) no-repeat center/contain;mask:var(--onda) no-repeat center/contain}
+.beep{--onda:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' d='M1.2 8C2.6 3.2 4.6 3.2 5.7 8S8.8 12.8 10.2 8S13.4 3.2 14.8 8'/%3E%3C/svg%3E")}
+.buzz{--onda:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23000' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' d='M1.2 8L2.6 4.4L4.4 11.6L6.2 4.4L8 11.6L9.8 4.4L11.6 11.6L13.4 4.4L14.8 8'/%3E%3C/svg%3E")}
 /* 13 ott, Alan: <<il numero di frammento potrebbe essere un po' piu' evidente>> */
 /* 14 ott: le figure del libro, che sono carta, dentro il sito che e' scuro. */
 figure.carta{margin:18px 0 22px;padding:0;background:#FDF9F2;border-radius:8px;overflow:hidden}
@@ -515,9 +520,9 @@ h1.marchione + .tesi{font-size:21px}
   I videogiochi su <b>laserdisc</b> dal 1983 al 1991, letti dentro le loro
   <b>ROM</b> &mdash; non come li ricordiamo, ma come sono scritti nella
   memoria della macchina.</p>
-<div class="avviso"><p><b>Questo sito &egrave; in lavorazione, e si corregge da s&eacute;.</b> Ogni pagina nasce da un programma che rilegge le ROM e rifiuta di scrivere se una sola delle sue <b>777 verifiche</b> non torna. Ma le verifiche riguardano ci&ograve; che si pu&ograve; contare: il resto lo si trova leggendo &mdash; ed &egrave; quello che stiamo facendo in questi giorni.</p><p>&#11088; Per questo in fondo a ogni pagina c&rsquo;&egrave; un <b>timbro</b>, che dice se &egrave; <b>in revisione</b> o &egrave; gi&agrave; stata <b>approvata</b>.</p></div>
+<div class="avviso"><p><b>Questo sito &egrave; in lavorazione, e si corregge da s&eacute;.</b> Ogni pagina nasce da un programma che rilegge le ROM e rifiuta di scrivere se una sola delle sue <b>791 verifiche</b> non torna. Ma le verifiche riguardano ci&ograve; che si pu&ograve; contare: il resto lo si trova leggendo &mdash; ed &egrave; quello che stiamo facendo in questi giorni.</p><p>&#11088; Per questo in fondo a ogni pagina c&rsquo;&egrave; un <b>timbro</b>, che dice se &egrave; <b>in revisione</b> o &egrave; gi&agrave; stata <b>approvata</b>.</p></div>
 </header>
-<p class="aggiornato">Sito aggiornato l&rsquo;ultima volta il <b>15 novembre 2026</b>.</p>
+<p class="aggiornato">Sito aggiornato l&rsquo;ultima volta il <b>4 dicembre 2026</b>.</p>
 <h2>Le macchine</h2>
 <p>Ogni gioco ha la sua pagina, con tutto quello che ne abbiamo scritto.</p>
 <div class="stanze" style="grid-template-columns:1fr">
